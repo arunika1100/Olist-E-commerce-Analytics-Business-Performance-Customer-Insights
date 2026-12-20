@@ -41,3 +41,28 @@ Interactive dashboard: (https://app.thebricks.com/file/2d27abe0-c1a0-4746-b350-b
 
 ## Project Outcome
 The analysis provides insights into revenue generation, customer behavior, seller performance, and delivery efficiency to support data-driven business decisions.
+
+
+## Dashboard Preview
+
+### Screenshot 1
+![Dashboard Screenshot 1](Screenshot%202026-12-21%20040651.png)
+
+### Screenshot 2
+![Dashboard Screenshot 2](Screenshot%202026-12-21%20040719.png)
+
+### Screenshot 3
+![Dashboard Screenshot 3](Screenshot%202026-12-21%20040812.png)
+
+### Screenshot 4
+![Dashboard Screenshot 4](Screenshot%202026-12-21%20040855.png)
+
+### Screenshot 5
+![Dashboard Screenshot 5](Screenshot%202026-12-21%20040922.png)
+
+### Screenshot 6
+![Dashboard Screenshot 6](Screenshot%202026-12-21%20040942.png)
+
+### Screenshot 7
+![Dashboard Screenshot 7](Screenshot%202026-12-21%20041004.png)
+
